@@ -1,0 +1,25 @@
+{
+  "name": "音声 前置きカッター",
+  "short_name": "前置きカッター",
+  "description": "リスニング音声の前置きを切り、考える時間の長い間を短くする道具。処理はブラウザの中だけで行われます。",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#fdf6e9",
+  "theme_color": "#0e7c6f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
